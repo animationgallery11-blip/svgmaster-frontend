@@ -13,7 +13,7 @@ async function generate() {
 
   try {
 
-    const res = await fetch(API_URL, {
+    const res = await fetch("https://svgmaster-backend.onrender.com/generate", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
