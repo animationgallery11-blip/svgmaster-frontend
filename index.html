@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SVGMaster AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>SVGMaster AI Generator</h1>
+
+    <input
+      id="prompt"
+      type="text"
+      placeholder="Enter design (e.g. cute panda silhouette)"
+    />
+
+    <button onclick="generate()">Generate SVG</button>
+
+    <div id="result"></div>
+
+    <button id="download" style="display:none">
+      Download SVG
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
